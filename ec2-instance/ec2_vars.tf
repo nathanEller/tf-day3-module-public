@@ -27,6 +27,8 @@ variable subnets{
 variable "web_sg"{
     type = list
 }
+
+variable "user_data"{}
 variable "region_ami_map"{
     type = map(string)
     default ={
